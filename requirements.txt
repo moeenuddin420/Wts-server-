@@ -1,0 +1,7 @@
+telethon
+fastapi
+uvicorn
+supabase
+pyjwt
+bcrypt
+httpx
